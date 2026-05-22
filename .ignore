@@ -1,0 +1,11 @@
+# Always-applied ignore patterns (respected by `ignore` crate without git)
+target/
+.lcci/
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+__pycache__/
+*.pyc
+*.pyo

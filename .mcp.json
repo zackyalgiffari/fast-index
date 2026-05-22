@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "lcci-search": {
+      "type": "stdio",
+      "command": "bash",
+      "args": [
+        "./scripts/lcci-mcp"
+      ],
+      "env": {}
+    }
+  }
+}

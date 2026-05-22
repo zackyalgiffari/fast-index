@@ -1,0 +1,13 @@
+# Rust
+/target
+**/*.rs.bk
+Cargo.lock.bak
+
+# LCCI index database — never commit this
+/.lcci/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

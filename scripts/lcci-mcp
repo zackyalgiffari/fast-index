@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+RELEASE_BIN="$ROOT/target/release/lcci"
+
+if [[ -x "$RELEASE_BIN" ]]; then
+  exec "$RELEASE_BIN" serve
+fi
+
+exec cargo run --quiet --manifest-path "$ROOT/Cargo.toml" -- serve
