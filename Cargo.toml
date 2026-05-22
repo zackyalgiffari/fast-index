@@ -15,7 +15,7 @@ name = "lcci"
 path = "src/main.rs"
 
 [dependencies]
-rmcp                = { version = "0.6",  features = ["server", "macros", "schemars", "transport-io"] }
+rmcp                = { version = "1.7",  features = ["server", "macros", "schemars", "transport-io"] }
 tokio               = { version = "1",    features = ["full"] }
 clap                = { version = "4",    features = ["derive"] }
 serde               = { version = "1",    features = ["derive"] }
